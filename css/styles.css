@@ -1,0 +1,56 @@
+/*  ejercicio 4: los encabezados  1en verde y párrafos en cursiva */
+h1 {
+  color: green;
+}
+p {
+  font-style: italic;
+}
+
+/* ejercicio 5: parrafo de clase "titulo" */
+.titulo {
+  color: red;
+  text-align: center;
+  font-size: 24px;
+}
+
+/* ejercicio 6: caja con fondo amarillo */
+.caja {
+  background-color: yellow;
+  border: 2px solid blue;
+  padding: 10px;
+  margin: 15px;
+}
+
+/* ejercicio 7: elemento unico con ID */
+#especial {
+  color: blue;
+  font-weight: bold;
+  border: 3px solid red;
+}
+
+/* ejercicio 8: boton independiente */
+.mi-boton {
+  background-color: green;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 20px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+/* ejercicio 9 y 10: contenedor con varias clases */
+.contenedor {
+  background-color: lightgray;
+  padding: 15px;
+  margin-top: 20px;
+}
+
+.borde {
+  border: 2px solid black;
+  border-radius: 15px;
+}
+
+.sombra {
+  box-shadow: 5px 5px 10px gray;
+}
